@@ -1,0 +1,9 @@
+<!doctype html><html lang=ru><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>Пой-бой • Музыкальная игра</title>
+<link rel="stylesheet" href="style.css">
+<div id=app></div><dialog id="setup" aria-labelledby="teamHeading"><form id="teamForm">
+<h2 id="teamHeading">Названия команд</h2>
+<label>Команда 1<input id="firstTeam" maxlength="16" placeholder="Команда 1" autofocus></label>
+<label>Команда 2<input id="secondTeam" maxlength="16" placeholder="Команда 2"></label>
+<div class="row"><button type="button" onclick="$('setup').close()">Назад</button><button type="submit" class="cta">Начать игру →</button></div>
+</form></dialog><dialog id=help></dialog>
+<script src="game.js"></script></html>
